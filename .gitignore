@@ -1,0 +1,21 @@
+results/
+result/
+results/**
+result/**
+code/results/**
+code/result/**
+./code/splits/**
+./code/split/**
+splits/**
+split/**
+# Ignore these specific directories relative to root
+results/
+result/
+code/results/
+code/result/
+code/splits/
+code/split/
+
+# Ignore any folder named 'splits' or 'split' anywhere in the repo
+splits/
+split/
